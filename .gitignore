@@ -1,0 +1,34 @@
+# 환경변수 및 시크릿 (API 키 포함 - 절대 커밋 금지)
+.env
+.env.local
+.env.production
+.mcp.json
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# 업로드된 파일
+backend/uploads/
+
+# 데이터 파일 (로컬 전용)
+backend/data/expenses.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
